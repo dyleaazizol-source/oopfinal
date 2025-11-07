@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reading Tracker – My Reading List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page-bg">
+    <header class="topbar">
+      <div class="app-title">
+        <img class="logo" src="images/read.png" alt="Book icon">Reading Tracker</div>
+      <div class="nav-links">
+        <button onclick="location.href='home.html'">Home</button>
+        <button onclick="location.href='search.html'">Search</button>
+        <button onclick="location.href='readinglist.html'">My Reading List</button>
+        <button onclick="location.href='about.html'">About</button>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <div class="card">
+        <h2>My Reading List</h2>
+        <p style="color:#8a7a67;font-size:.8rem;">You can edit status, add summary, or delete books here.</p>
+      </div>
+
+      <div class="card" id="listWrapper">
+        <table class="table-like" id="listTable">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Year</th>
+              <th>Status</th>
+              <th>Summary</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="listBody"></tbody>
+        </table>
+        <p id="emptyMsg" style="text-align:center;color:#8a7a67;font-size:.85rem;margin-top:1rem;display:none;">
+          No books yet. Go to "Search" and add some 📚
+        </p>
+      </div>
+
+      <!-- Centered Done button -->
+      <div class="center-actions">
+        <button class="btn go-home" onclick="location.href='home.html'">Done</button>
+      </div>
+
+      <!-- simple modal -->
+      <div id="editModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.2); align-items:center; justify-content:center;">
+        <div style="background:#fffaf3;padding:1rem 1.1rem;border-radius:1rem;min-width:360px;box-shadow:0 10px 30px rgba(0,0,0,.1);">
+          <h3>Edit Book</h3>
+          <label>Status</label>
+          <select id="editStatus" style="width:100%;padding:.45rem .5rem;margin-bottom:.6rem;border-radius:.4rem;border:1px solid rgba(0,0,0,.08);">
+            <option>Not started</option>
+            <option>Reading</option>
+            <option>Finished</option>
+          </select>
+          <label>Summary / Notes</label>
+          <textarea id="editSummary" rows="4" style="width:100%;padding:.45rem .5rem;border-radius:.4rem;border:1px solid rgba(0,0,0,.08);"></textarea>
+          <div style="text-align:right;margin-top:.7rem;">
+            <button class="btn" id="saveEditBtn">Save</button>
+            <button class="btn" style="background:#ccc;color:#000;" id="cancelEditBtn">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Popup for success messages -->
+    <div id="popup" class="popup"></div>
+
+    <footer class="footer">
+      <p>© 2025 Reading Tracker | All Rights Reserved | Developed by Dylea</p>
+    </footer>
+
+    <script src="readinglist.js"></script>
+  </body>
+</html>

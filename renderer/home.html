@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Reading Tracker - Home</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="home-bg">
+    <header class="topbar">
+      <div class="app-title">
+        <img class="logo" src="images/read.png" alt="Book icon">Reading Tracker</div>
+      <div class="nav-links">
+        <button class="active" onclick="location.href='home.html'">Home</button>
+        <button onclick="location.href='search.html'">Search</button>
+        <button onclick="location.href='readinglist.html'">My Reading List</button>
+        <button onclick="location.href='about.html'">About</button>
+      </div>
+    </header>
+    <main class="main-container">
+      <!-- HERO -->
+      <div class="card" style="text-align:center">
+        <h1>Welcome to Reading Tracker</h1>
+        <p>Track your reading journey and discover new books by your favorite authors.</p>
+        <button class="btn" onclick="location.href='search.html'">Start Searching</button>
+      </div>
+      <!-- 🔖 QUOTE OF THE DAY -->
+      <div class="card" id="quoteCard">
+        <h3 style="display:flex; align-items:center; gap:8px;">
+  <img src="images/clean.png" alt="quote icon" style="width:26px; height:26px;" />
+  Quote of the Day
+</h3>
+        <p id="quoteText" style="font-size:1.05rem; line-height:1.7;">
+          Loading quote…
+        </p>
+        <div style="display:flex; align-items:center; gap:.6rem; margin-top:.6rem;">
+          <span id="quoteAuthor" class="badge">—</span>
+          <button id="refreshQuote" class="small-btn" type="button" style="margin-left:auto;">
+            Refresh
+          </button>
+        </div>
+        <p id="quoteStatus" style="color:#8a7a67; font-size:.8rem; margin-top:.5rem;"></p>
+      </div>
+    </main>
+    <footer class="footer">
+      <p>© 2025 Reading Tracker | All Rights Reserved | Developed by Dylea</p>
+    </footer>
+    <script src="home.js"></script>
+  </body>
+</html>

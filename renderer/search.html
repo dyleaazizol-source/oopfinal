@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reading Tracker – Search Author</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page-bg">
+    <header class="topbar">
+      <div class="app-title">
+        <img class="logo" src="images/read.png" alt="Book icon">Reading Tracker</div>
+      <div class="nav-links">
+        <button onclick="location.href='home.html'">Home</button>
+        <button class="active" onclick="location.href='search.html'">Search</button>
+        <button onclick="location.href='readinglist.html'">My Reading List</button>
+        <button onclick="location.href='about.html'">About</button>
+      </div>
+    </header>
+    <main class="main-container">
+      <div class="card">
+        <h2>Search Author</h2>
+        <p>Type an author name to get their books from Open Library.</p>
+        <div class="search-row">
+          <input id="authorInput" type="text" placeholder="e.g. Roald Dahl, JK Rowling, C. S. Lewis" />
+          <button class="btn" id="searchBtn">Search</button>
+        </div>
+        <p id="searchStatus" style="margin-top:.6rem;color:#8a7a67;font-size:.8rem;"></p>
+      </div>
+      <div class="card" id="authorResults" style="display:none;">
+        <h3>Authors found</h3>
+        <div class="list" id="authorList"></div>
+      </div>
+      <div class="card">
+        <h3>Featured Books</h3>
+        <p style="color:#8a7a67;font-size:.78rem;margin-bottom:.6rem;">
+          Some books to start with. You can still search above 👆
+        </p>
+        <div id="featuredGrid" class="featured-grid"></div>
+      </div>
+    </main>
+    <div id="popup" class="popup">Book added.</div>
+    // book details
+    <div id="bookModal" style="display:none;
+      position:fixed;inset:0;background:rgba(0,0,0,.35);
+      z-index:999;align-items:center;justify-content:center;">
+      <div style="background:#fffdf8;border-radius:1rem;max-width:560px;width:92%;
+          box-shadow:0 12px 40px rgba(0,0,0,.18);padding:1rem 1.2rem;position:relative;">
+        <button id="modalClose" class="small-btn" 
+          style="position:absolute;top:.7rem;right:.7rem;">Close</button>
+        <h3 style="margin-bottom:.4rem;">Book details</h3>
+        <div id="modalBody" style="line-height:1.55;"></div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>© 2025 Reading Tracker | All Rights Reserved | Developed by Dylea</p>
+    </footer>
+    <script src="search.js"></script>
+  </body>
+</html>

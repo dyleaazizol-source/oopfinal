@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reading Tracker – Author's Books</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page-bg">
+    <header class="topbar">
+      <div class="app-title">
+        <img class="logo" src="images/read.png" alt="Book icon">Reading Tracker</div>
+      <div class="nav-links">
+        <button onclick="location.href='home.html'">Home</button>
+        <button onclick="location.href='search.html'">Search</button>
+        <button onclick="location.href='readinglist.html'">My Reading List</button>
+        <button onclick="location.href='about.html'">About</button>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <div class="card">
+        <h2 id="authorTitle">Author's Books</h2>
+        <p id="authorSub" style="color:#8a7a67;font-size:.85rem;"></p>
+      </div>
+
+      <!-- 2-column layout: left = list, right = detail -->
+      <div class="author-layout">
+        <div class="card">
+          <h3>Top works</h3>
+          <div id="bookList" class="book-grid"></div>
+          <p id="bookStatus" style="margin-top:.6rem;color:#8a7a67;font-size:.8rem;"></p>
+        </div>
+
+        <div class="card" id="detailCard">
+          <h3>Book details</h3>
+          <p style="color:#8a7a67;font-size:.75rem;">Click any book from the list to see more info.</p>
+          <div id="detailBody">
+            <!-- will be filled by JS -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="popup" class="popup">Book successfully added to Reading List!</div>
+
+    <footer class="footer">
+      <p>© 2025 Reading Tracker | All Rights Reserved | Developed by Dylea</p>
+    </footer>
+
+    <script src="author.js"></script>
+  </body>
+</html>
